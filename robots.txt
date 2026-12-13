@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perpanjangkta.com/sitemap.xml
